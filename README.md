@@ -13,6 +13,7 @@ Nape is a wireless trackball input device based on ZMK firmware.
 ## Documentation
 
 - [Build guide (Japanese)](doc/build-guide.md)
+- ECAD Forge · [Nape schematic](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fmenbou0202%2FNape%2Fblob%2Fmain%2Fpcb%2FNape.kicad_sch&view=schematic) · [PCB layout](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fmenbou0202%2FNape%2Fblob%2Fmain%2Fpcb%2FNape.kicad_pcb&view=pcb)
 
 The firmware configuration is available at [menbou0202/zmk-config-nape](https://github.com/menbou0202/zmk-config-nape).
 
