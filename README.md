@@ -13,9 +13,7 @@ Nape is a wireless trackball input device based on ZMK firmware.
 ## Documentation
 
 - [Build guide (Japanese)](doc/build-guide.md)
-
-To check the PMW3610 wiring against your firmware, follow the sensor signals from U3 to the XIAO (U1) on the [schematic](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fmenbou0202%2FNape%2Fblob%2Fmain%2Fpcb%2FNape.kicad_sch&view=schematic).
-The [PCB layout](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fmenbou0202%2FNape%2Fblob%2Fmain%2Fpcb%2FNape.kicad_pcb&view=pcb) shows where to probe each signal on the XIAO header: `MOTION` on D0, `SDIO` on D4, `SCLK` on D5 and `CS` on D6.
+- ECAD Forge · [Nape schematic](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fmenbou0202%2FNape%2Fblob%2Fmain%2Fpcb%2FNape.kicad_sch&view=schematic) · [PCB layout](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fmenbou0202%2FNape%2Fblob%2Fmain%2Fpcb%2FNape.kicad_pcb&view=pcb)
 
 The firmware configuration is available at [menbou0202/zmk-config-nape](https://github.com/menbou0202/zmk-config-nape).
 
